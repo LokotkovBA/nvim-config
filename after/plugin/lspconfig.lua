@@ -82,7 +82,7 @@ vim.lsp.config('ts_ls', {
 
         local opts = { buffer = bufnr, remap = false }
 
-        vim.keymap.set("n", "gd", "<cmd>TypescriptGoToSourceDefinition<cr>", opts)
+        vim.keymap.set("n", "gd", function() vim.lsp.buf.definition() end, opts)
     end,
     init_options = {
         plugins = {
