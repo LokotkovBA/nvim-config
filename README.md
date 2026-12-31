@@ -1,22 +1,24 @@
 # nvim-config
-1)
+
+## Install
+
+1. Clone this config:
+
 ```shell
-git clone --depth 1 https://github.com/wbthomason/packer.nvim\
- ~/.local/share/nvim/site/pack/packer/start/packer.nvim
-```
-2)
-```shell
-git clone https://github.com/LokotkovBA/nvim-config\
- ~/.config/nvim
+git clone https://github.com/LokotkovBA/nvim-config ~/.config/nvim
 ```
 
-3)
+2. Start Neovim.
+
 ```shell
-nvim ~/.config/nvim/lua/segosh/packer.lua
+nvim
 ```
+
+3. Install/update plugins with:
+
 ```vim
-:so
-:PackerSync
+:Lazy sync
 ```
-4) ????
-5) PROFIT!!!
+
+4. ????
+5. PROFIT!!!
